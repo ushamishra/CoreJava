@@ -5,13 +5,17 @@ public class Employee {
 
     private String name;
 
-    private float sal;
+    protected float sal;
 
     private String department;
 
     private float age;
 
     private String address;
+
+    public static String companyName = "ABC";
+
+
 
 
 
@@ -23,6 +27,7 @@ public class Employee {
         this.age = age;
         this.address = address;
     }
+
 
     public Employee(String name, float sal, String department, float age, String address) {
         this.name = name;
@@ -78,4 +83,25 @@ public class Employee {
     public void setAddress(String address) {
         this.address = address;
     }
-}
+
+
+    public String getCompanyName() {
+        return Employee.companyName;
+    }
+
+    public static void assignDepartment(int examScore, Employee obj){
+
+        if(examScore > 90 && examScore <= 100){
+            obj.department = "Reeasearch & development";
+        } else if(examScore > 80 && examScore<= 90) {
+            obj.department = "Admin";
+        } else {
+            obj.department = "Floor Worker";
+            }
+        }
+
+
+    }
+
+
+
