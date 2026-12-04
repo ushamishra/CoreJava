@@ -1,6 +1,11 @@
 package com.abc.staff;
 
 
+import com.db.AWSDB;
+import com.db.Connection;
+import com.db.MySqL;
+import com.db.OracleConnection;
+
 public class EmployeeDBConnector {
 
     public static void main(String[] args) {
@@ -9,6 +14,10 @@ public class EmployeeDBConnector {
 
         System.out.println("Welcome to Employee system to save data");
         System.out.println("Do you want to save emplyee data ? Pass  Y or N as second argument along with employee name");
+
+        String strName = "prasuna".toUpperCase();
+
+        System.out.println(strName);
 
         if(args[1] != null &&  args[1].equalsIgnoreCase("N"))
             doYouStillNeedToEnterData = false;
@@ -30,6 +39,10 @@ public class EmployeeDBConnector {
 
 
              Employee emp1 = new Employee("Thomas",2345.65f,"ABC",32.2f,"ashgdgs dsahj");
+
+
+             Connection con = new AWSDB();
+             con.dbConnect("10.12.34.189","root","root");
 
 
 

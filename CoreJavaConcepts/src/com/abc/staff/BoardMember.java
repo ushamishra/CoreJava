@@ -50,7 +50,4 @@ public class BoardMember extends Employee {
     }
 
 
-
-
-
 }
